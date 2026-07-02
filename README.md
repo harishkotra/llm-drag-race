@@ -4,6 +4,17 @@ A single-page demo that races two LLM providers side-by-side with live streaming
 
 Watch tokens stream in real time, compare Time to First Token (TTFT) and total completion time, and inspect gateway-level telemetry that proves every request flows through the proxy.
 
+#### Screenshots
+
+https://github.com/user-attachments/assets/f3e2bade-7335-4e62-8b02-e8a7e4900a08
+
+<img width="2984" height="3252" alt="screencapture-localhost-8000-2026-07-02-17_07_39" src="https://github.com/user-attachments/assets/329f8f53-2ff3-4e16-a804-1726eb31539d" />
+<img width="2984" height="6730" alt="screencapture-localhost-8000-2026-07-02-17_07_54" src="https://github.com/user-attachments/assets/f49a9863-209a-4e82-8314-a2ce82c891bf" />
+<img width="2984" height="2726" alt="screencapture-localhost-8000-2026-07-02-17_08_06" src="https://github.com/user-attachments/assets/40919575-14d9-4a19-8ba3-eddfdb643666" />
+<img width="2984" height="6896" alt="screencapture-localhost-8000-2026-07-02-17_08_23" src="https://github.com/user-attachments/assets/9ed813e9-f2be-4647-a098-0e86f221dbed" />
+<img width="2984" height="2500" alt="screencapture-localhost-8000-2026-07-02-17_07_16" src="https://github.com/user-attachments/assets/43eed643-171a-49fb-826f-3b54968b4390" />
+<img width="2984" height="6596" alt="screencapture-localhost-8000-2026-07-02-17_07_27" src="https://github.com/user-attachments/assets/eba51bb9-12a5-4957-a9e1-f68c4db55942" />
+
 ---
 
 ## What it demonstrates
