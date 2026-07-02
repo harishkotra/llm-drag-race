@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+llm:
+  models:
+  - name: gpt-4o-mini
+    provider: openai
+    params:
+      apiKey: "$OPENAI_API_KEY"
+  - name: llama-3.3-70b-versatile
+    provider: groq
+    params:
+      apiKey: "$GROQ_API_KEY"
